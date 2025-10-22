@@ -1,0 +1,105 @@
+<Container>
+    <Row>
+        <Col md ={4}></col>
+        <Col md ={4}></col>
+        <Col md ={4}></col>
+    </Row>
+</Container>
+
+Json server
+-----------
+
+-it is a light-weight and easy to use node.js tool that stimulate a RESTful api using json file as the data source.
+-it helps the developers to create mock api without using complex server side(if the server is not ready yet).
+
+Features
+---------
+1) easy to setup
+2) supports http methods
+3) handles CRUD operations
+4) create custom routes
+
+steps to setup a json server
+---------------------------
+1) create a seperate folder for server
+2) create package.json file - command - npm init --y
+3) install json server library - npm install json-server
+4) create .gitignore file and type node_module 
+5) create a json file to store data.
+6) create index.js file - entry point to the server side
+7) edit the script tag to run the index.js file
+
+
+index.js
+----------------
+1) import json server library - require keyword
+2) create the server using create method in the library
+3) setup port for the server
+4) run the server and make it listen to the request coming to the server.
+5) invoke middleware to parse the json data
+
+
+middleware: is a function which have the ability to break the request response cycle
+-default(): predefined middleware
+
+nodemon: auto compilation at server side. - npm install nodemon .
+    if want to use nodemon for all project, use command - npm i -g nodemon
+
+AXIOS
+-----
+- Axios is a promise-based HTTP client for node.js and the browser.
+- command - npm install axios
+
+syntax
+-------
+axios({
+    method:"",
+    url:"",
+    data:"",
+    headers:"",
+})
+
+useEffect: used to handle side effect
+---------
+-side effect are activities that act against pure function
+
+syntax
+-------
+useEffect(()=>{
+
+},dependency)
+
+    -dependency - optional
+    -dependency - no dependency
+                -//Runs on every render
+                UseEffect(()=>{
+                    //Runs on every render
+                })
+
+                -empty array
+                useEffect(()=>{
+                    //Runs only on the first render
+                },[])
+
+                -states / props
+                useEffect(()=>{
+                    //Runs the first render and if the state or prop value changes
+                },[state,props])
+
+1) state lifting
+    -it is a concept in react where a state from the child component is move/ create in the common parent.
+    -used for data sharing between component that are not having a parent and child relation.
+
+    steps
+    ------
+    1) create the state in the common parent
+    2) share the state to the child which need the data using props
+    3) share the function to change to state to the next child which provide the data.
+
+    Drag and drop mechanism
+    -----------------------
+    1) draggable - it's an attribute that must be placed on the element which need to be dragged
+    2) onDragStart - event to share the data while dragging the data
+    3) droppable - it's an attribute that must be placed on the element which need to be dragged
+    4) onDragOver() - event to prevent the data lose
+    5) onDrop()- event  to accept the shared data.

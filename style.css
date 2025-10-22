@@ -1,0 +1,20 @@
+.card {
+    transition: transform 0.3s ease;
+}
+
+.card:hover{
+    transform: scale(1.1);
+}
+
+.category-input::placeholder{
+    color: orange;
+    opacity: 1;
+}
+
+@media (max-width: 768px) {
+  .second-column {
+    padding-top: 30px;
+    padding-bottom: 70%;
+  }
+}  
+
