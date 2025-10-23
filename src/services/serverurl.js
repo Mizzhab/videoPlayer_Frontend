@@ -1,1 +1,1 @@
-export const serverurl = 'https://mediaplayer-backend-yyt8.onrender.com'
+export const serverurl = 'https://videoplayer-backend-il2t.onrender.com'

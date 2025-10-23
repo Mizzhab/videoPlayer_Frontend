@@ -42,7 +42,7 @@ function VideoCard({video, setDeleteVideoProp, present}) {
     }
 
   return (
-    <Card style={{width:'100%'}} className='p-2' draggable onDragStart={(e)=>videoDrag(e, video)}>
+    <Card style={{width:'100%', height: !present?'420px': "auto"}} className='p-2' draggable onDragStart={(e)=>videoDrag(e, video)}>
       {!present && <Card.Img src={video?.imageUrl} style={{height:'300px', objectFit:'cover'}} onClick={handlOpen}/>}
       <Card.Body className='d-flex justify-content-between'>
         <Card.Text>

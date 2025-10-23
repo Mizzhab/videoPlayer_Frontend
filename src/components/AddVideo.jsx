@@ -33,7 +33,7 @@ function AddVideo({setAddStatus}) {
       toast.info('please fill the form completely')
     }else{
       if(embedLink.startsWith('https://www.youtube.com/watch?')){
-        const link = embedLink.slice(-11)
+        const link = embedLink.slice(32,43)
         const emlink = 'https://www.youtube.com/embed/'+link
         const result = await addVideoApi({caption, imageUrl, embedLink: emlink})
         if( result.status >=200 && result.status<300){
